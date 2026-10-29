@@ -1,0 +1,27 @@
+# 数据：不随仓库分发
+1/
+data/
+*.csv
+*.xls
+*.xlsx
+!output/**/tables/*.csv
+
+# 逐样本衍生物：来自 Kaggle 记录，公开等于变相再分发
+output/**/data/
+output/diagnostics/
+
+# 过程稿与备份
+备份/
+*.docx
+*.pdf
+
+# 运行产物
+__pycache__/
+*.py[cod]
+*.pkl
+
+# 编辑器
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

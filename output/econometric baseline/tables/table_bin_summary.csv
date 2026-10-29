@@ -1,0 +1,11 @@
+﻿,变量,中文名,箱数,零违约箱,占比<5%的箱,WoE范围,单调性ρ,是否入选评分卡
+0,RevolvingUtilizationOfUnsecuredLines,额度使用率,4,0,0,2.4837,1.0,是
+1,age,年龄,5,0,0,1.5428,-1.0,是
+2,DebtRatio,负债率,2,0,0,0.2621,,否（IV<0.02）
+3,MonthlyIncome,月收入,4,0,0,0.8622,-1.0,是
+4,NumberOfTime30-59DaysPastDueNotWorse,逾期30-59天次数,3,0,0,2.445,1.0,是
+5,NumberOfTime60-89DaysPastDueNotWorse,逾期60-89天次数,2,0,0,2.3633,,是
+6,NumberOfTimes90DaysLate,逾期90天以上次数,2,0,0,2.6865,,是
+7,NumberOfOpenCreditLinesAndLoans,信贷账户数,4,0,0,0.8572,-1.0,是
+8,NumberRealEstateLoansOrLines,房地产贷款数,2,0,0,0.2536,,否（IV<0.02）
+9,NumberOfDependents,受抚养人数,4,0,1,0.7246,1.0,是

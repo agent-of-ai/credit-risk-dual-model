@@ -1,0 +1,9 @@
+﻿,变量,VIF,判定,尺度
+0,RevolvingUtilizationOfUnsecuredLines,1.2417713332319764,可接受(<5),WoE
+1,NumberOfTimes90DaysLate,1.2078681794181716,可接受(<5),WoE
+2,NumberOfTime30-59DaysPastDueNotWorse,1.1923776690174097,可接受(<5),WoE
+3,NumberOfTime60-89DaysPastDueNotWorse,1.1804940124369432,可接受(<5),WoE
+4,age,1.1306936716083065,可接受(<5),WoE
+5,NumberOfOpenCreditLinesAndLoans,1.126813175494356,可接受(<5),WoE
+6,NumberOfDependents,1.1019214903742005,可接受(<5),WoE
+7,MonthlyIncome,1.0865758772989367,可接受(<5),WoE

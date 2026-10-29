@@ -1,0 +1,11 @@
+﻿,变量,中文名,VIF_全样本,VIF_剔除特殊码
+0,NumberOfTime60-89DaysPastDueNotWorse,逾期60-89天次数,86.95,1.18
+1,NumberOfTimes90DaysLate,逾期90天以上次数,68.96,1.15
+2,NumberOfTime30-59DaysPastDueNotWorse,逾期30-59天次数,38.95,1.18
+3,NumberOfOpenCreditLinesAndLoans,信贷账户数,1.3,1.3
+4,NumberRealEstateLoansOrLines,房地产贷款数,1.3,1.3
+5,age,年龄,1.15,1.15
+6,RevolvingUtilizationOfUnsecuredLines,额度使用率,1.14,1.21
+7,NumberOfDependents_fill,受抚养人数(填充),1.09,1.1
+8,DebtRatio,负债率,1.05,1.05
+9,MonthlyIncome_fill,月收入(填充),1.02,1.02

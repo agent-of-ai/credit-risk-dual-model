@@ -1,0 +1,11 @@
+﻿,变量,VIF,判定,尺度
+0,NumberOfTime60-89DaysPastDueNotWorse,86.94704985328265,严重(>10),原始
+1,NumberOfTimes90DaysLate,68.9590555817363,严重(>10),原始
+2,NumberOfTime30-59DaysPastDueNotWorse,38.94860784387499,严重(>10),原始
+3,NumberOfOpenCreditLinesAndLoans,1.302346294204722,可接受(<5),原始
+4,NumberRealEstateLoansOrLines,1.3021924521951276,可接受(<5),原始
+5,age,1.1509555651367611,可接受(<5),原始
+6,RevolvingUtilizationOfUnsecuredLines,1.1448757219118768,可接受(<5),原始
+7,NumberOfDependents_fill,1.0945224294309686,可接受(<5),原始
+8,DebtRatio,1.0536010150678397,可接受(<5),原始
+9,MonthlyIncome_fill,1.0181070851281375,可接受(<5),原始

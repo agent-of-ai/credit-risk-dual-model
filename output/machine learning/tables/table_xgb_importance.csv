@@ -1,0 +1,14 @@
+﻿,变量,中文名,增益占比%,分裂次数,平均覆盖,先验方向,OLS(M3)系数,OLS显著性,OLS方向
+0,NumberOfTimes90DaysLate,逾期90天以上次数,36.736,307,6.0,正(+),,,—
+1,NumberOfTime60-89DaysPastDueNotWorse,逾期60-89天次数,16.685,246,6.0,正(+),,,—
+2,NumberOfTime30-59DaysPastDueNotWorse,逾期30-59天次数,14.41,364,4.0,正(+),,,—
+3,RevolvingUtilizationOfUnsecuredLines,额度使用率,12.31,899,1.0,正(+),0.153125,***,正(+)
+4,RU_over_limit_flag,RU_over_limit_flag,10.559,53,34.0,—,,,—
+5,age,年龄,2.155,743,1.0,负(−),-0.000447,***,负(−)
+6,NumberRealEstateLoansOrLines,房地产贷款数,1.827,388,3.0,—,0.004742,***,正(+)
+7,NumberOfOpenCreditLinesAndLoans,信贷账户数,1.503,671,2.0,—,0.00051,***,正(+)
+8,MonthlyIncome,月收入,1.108,880,1.0,—,,,—
+9,DebtRatio,负债率,1.105,952,1.0,正(+),-0.000282,,负(−)
+10,DebtRatio_unreliable_flag,DebtRatio_unreliable_flag,0.898,5,506.0,—,,,—
+11,NumberOfDependents,受抚养人数,0.704,233,4.0,—,,,—
+12,late_special_flag,late_special_flag,0.0,0,,—,,,—
