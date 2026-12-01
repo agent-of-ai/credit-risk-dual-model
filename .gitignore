@@ -25,3 +25,8 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# dl module: archive & smoke artifacts stay local
+output/deep learning/runs_archive/
+output/deep learning/smoke/
+
